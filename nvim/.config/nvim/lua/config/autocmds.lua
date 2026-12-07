@@ -11,7 +11,7 @@
 vim.api.nvim_create_autocmd("BufNewFile", {
   pattern = "*.cpp",
   callback = function()
-    vim.api.nvim_buf_set_lines(0, 0, 0, false, {
+    vim.api.nvim_buf_set_lines(0, 0, -1, false, {
       "#include <bits/stdc++.h>",
       "using namespace std;",
       "",
